@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="traitement.php" method="post">
+        <label>Votre identite complete</label>
+        <div>
+            <label for="nom">Nom:</label>
+            <input type="text" id="nom" required placeholder="votre nom">
+        </div>
+
+        <div>
+            <label for="postnom">Post-nom:</label>
+            <input type="text" id="postnom" placeholder="Votre postnom" required>
+        </div>
+
+        <div>
+            <label>Votre genre:</label>
+
+            <label for="masculin">M</label>
+            <input type="radio" name="gender" id="masculin" required checked>
+
+            <label for="feminin">F</label>
+            <input type="radio" id="feminin" name="gender">
+        </div>
+
+        <div>
+            <label for="age">Selectionner votre age</label>
+            <select name="" id="">
+                <option value="Enfant" selected>1-5 ans</option>
+                <option value="pubert">6- 12 ans</option>
+                <option value="adolescent">15-18 ans</option>
+            </select>
+        </div>
+    </form>
+</body>
+</html>
